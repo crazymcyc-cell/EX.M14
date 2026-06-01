@@ -1,0 +1,186 @@
+/* Variáveis de Cores Personalizadas */
+:root {
+  --cor-primaria: #d4af37; /* Dourado */
+  --cor-primaria-hover: #b5952f;
+  --cor-escura: #121212;
+  --cor-texto: #e0e0e0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: var(--cor-escura);
+  color: var(--cor-texto);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand {
+  font-family: "Oswald", sans-serif;
+  text-transform: uppercase;
+}
+
+/* Estilização da Navbar */
+.navbar {
+  background-color: rgba(18, 18, 18, 0.95) !important;
+  border-bottom: 2px solid var(--cor-primaria);
+}
+.navbar-brand {
+  color: var(--cor-primaria) !important;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.nav-link {
+  color: #fff !important;
+  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+  color: var(--cor-primaria) !important;
+}
+
+/* Seção Home / Hero Banner */
+#home {
+  height: 100vh;
+  min-height: 500px;
+
+  /* --- CONFIGURAÇÃO DO FUNDO --- */
+  background-color: #121212; /* Cor de segurança */
+
+  /* AQUI: Substitua 'banner.jpg' pelo nome exato do seu arquivo local */
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("../img/home.avif");
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.hero-title {
+  font-size: 4rem;
+  color: #fff;
+  margin-bottom: 20px;
+}
+.hero-subtitle {
+  font-size: 1.5rem;
+  color: var(--cor-primaria);
+  margin-bottom: 30px;
+}
+
+/* Botões Personalizados */
+.btn-custom {
+  background-color: var(--cor-primaria);
+  color: #000;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 12px 30px;
+  border-radius: 0;
+  transition:
+    background-color 0.3s,
+    transform 0.3s;
+  border: none;
+}
+.btn-custom:hover {
+  background-color: var(--cor-primaria-hover);
+  color: #000;
+  transform: translateY(-3px);
+}
+
+/* Seções Gerais */
+.section-title {
+  color: var(--cor-primaria);
+  margin-bottom: 50px;
+  text-align: center;
+  position: relative;
+}
+.section-title::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background-color: var(--cor-primaria);
+  display: block;
+  margin: 10px auto 0;
+}
+
+/* Cards de Serviços */
+.service-card {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 5px;
+  overflow: hidden;
+  transition:
+    transform 0.3s,
+    border-color 0.3s;
+}
+.service-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--cor-primaria);
+}
+.service-card img {
+  height: 250px;
+  object-fit: cover;
+}
+.service-card .card-body {
+  padding: 25px;
+}
+.service-price {
+  color: var(--cor-primaria);
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Depoimentos Carousel */
+#depoimentos {
+  background-color: #1a1a1a;
+  padding: 80px 0;
+}
+.testimonial-text {
+  font-size: 1.2rem;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+.carousel-indicators [data-bs-target] {
+  background-color: var(--cor-primaria);
+}
+
+/* Formulário de Contato */
+.form-control {
+  background-color: #222;
+  border: 1px solid #444;
+  color: #fff;
+  border-radius: 0;
+}
+.form-control:focus {
+  background-color: #222;
+  border-color: var(--cor-primaria);
+  color: #fff;
+  box-shadow: 0 0 0 0.25rem rgba(212, 175, 55, 0.25);
+}
+
+/* Rodapé */
+footer {
+  background-color: #0a0a0a;
+  padding: 20px 0;
+  border-top: 1px solid #333;
+}
+
+/* Responsividade Extra */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+}

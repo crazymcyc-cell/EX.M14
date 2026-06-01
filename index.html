@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Barbearia Estilo Livre</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Google Fonts: Oswald para os títulos e Roboto para os textos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&family=Roboto:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS v5.3.0 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+  </head>
+  <body
+    data-bs-spy="scroll"
+    data-bs-target="#navbarNav"
+    data-bs-offset="70"
+    tabindex="0"
+  >
+    <!-- CABEÇALHO E NAVEGAÇÃO -->
+    <header>
+      <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+          <!-- Logo -->
+          <a class="navbar-brand" href="#home">
+            <i class="bi bi-scissors me-2"></i>ESTILO LIVRE
+          </a>
+
+          <!-- Botão Mobile -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon" style="filter: invert(1)"></span>
+          </button>
+
+          <!-- Menu -->
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navbarNav"
+          >
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="#home">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#sobre">Sobre Nós</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#servicos">Serviços</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#depoimentos">Depoimentos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contato">Contato</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- SEÇÃO HOME / BANNER -->
+    <section id="home">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <h1 class="hero-title">A Arte da Barbearia Clássica</h1>
+            <p class="hero-subtitle">
+              Seu estilo, nossa assinatura. Onde tradição e modernidade se
+              encontram.
+            </p>
+            <a href="#contato" class="btn btn-custom btn-lg mt-3"
+              >Agendar Horário</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO SOBRE NÓS -->
+    <section id="sobre" class="py-5 mt-5">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <!-- Imagem -->
+          <div class="col-lg-6">
+            <img
+              src="img/interior-barb.avif"
+              alt="Interior da Barbearia"
+              class="img-fluid rounded shadow-lg"
+            />
+          </div>
+          <!-- Texto -->
+          <div class="col-lg-6">
+            <h2 class="section-title text-start mb-4">Sobre a Estilo Livre</h2>
+            <p class="lead">
+              Desde 2015, a <strong>Estilo Livre</strong> redefine o conceito de
+              cuidado masculino. Nós não oferecemos apenas um corte de cabelo ou
+              barba, oferecemos uma experiência completa.
+            </p>
+            <p>
+              Nossa equipe de barbeiros é altamente qualificada e apaixonada
+              pela arte. Com um ambiente rústico, climatizado, música ambiente
+              de qualidade e aquela cerveja gelada de cortesia, garantimos que
+              seu momento de cuidado seja relaxante e revigorante.
+            </p>
+            <div class="d-flex mt-4">
+              <div class="me-4 text-center">
+                <h3 style="color: var(--cor-primaria)">10k+</h3>
+                <p class="text-muted small">Clientes Satisfeitos</p>
+              </div>
+              <div class="text-center">
+                <h3 style="color: var(--cor-primaria)">8+</h3>
+                <p class="text-muted small">Anos de Experiência</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO SERVIÇOS -->
+    <section id="servicos" class="py-5">
+      <div class="container">
+        <h2 class="section-title">Nossos Serviços</h2>
+
+        <div class="row g-4 mt-2">
+          <!-- Serviço 1 -->
+          <div class="col-md-4">
+            <div class="card service-card h-100">
+              <img
+                src="img/corte-cabelo.avif"
+                class="card-img-top"
+                alt="Corte de Cabelo"
+              />
+              <div class="card-body text-center">
+                <h4 class="card-title text-white">Corte Clássico & Moderno</h4>
+                <p class="card-text text-muted">
+                  Do degradê perfeito aos estilos vintage, nossos barbeiros
+                  dominam todas as técnicas.
+                </p>
+                <span class="service-price">R$ 45,00</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Serviço 2 -->
+          <div class="col-md-4">
+            <div class="card service-card h-100">
+              <img
+                src="img/barba-terapia.avif"
+                class="card-img-top"
+                alt="Barba Terapia"
+                onerror="
+                  this.src = 'https://via.placeholder.com/600x400?text=Barba'
+                "
+              />
+              <div class="card-body text-center">
+                <h4 class="card-title text-white">Barboterapia Completa</h4>
+                <p class="card-text text-muted">
+                  Aparação, alinhamento, toalha quente e produtos premium para
+                  hidratar sua barba e pele.
+                </p>
+                <span class="service-price">R$ 35,00</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Serviço 3 -->
+          <div class="col-md-4">
+            <div class="card service-card h-100">
+              <img
+                src="img/estilo-livre.avif"
+                class="card-img-top"
+                alt="Combo Estilo Livre"
+              />
+              <div class="card-body text-center">
+                <h4 class="card-title text-white">Combo Estilo Livre</h4>
+                <p class="card-text text-muted">
+                  Corte + Barba + Sobrancelha. A transformação completa para
+                  você sair impecável.
+                </p>
+                <span class="service-price">R$ 75,00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO DEPOIMENTOS (CAROUSEL) -->
+    <section id="depoimentos">
+      <div class="container">
+        <h2 class="section-title">O Que Dizem Nossos Clientes</h2>
+
+        <div class="row justify-content-center mt-5">
+          <div class="col-md-8 text-center">
+            <div
+              id="carouselDepoimentos"
+              class="carousel slide"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-indicators" style="bottom: -50px">
+                <button
+                  type="button"
+                  data-bs-target="#carouselDepoimentos"
+                  data-bs-slide-to="0"
+                  class="active"
+                  aria-current="true"
+                  aria-label="Slide 1"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#carouselDepoimentos"
+                  data-bs-slide-to="1"
+                  aria-label="Slide 2"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#carouselDepoimentos"
+                  data-bs-slide-to="2"
+                  aria-label="Slide 3"
+                ></button>
+              </div>
+
+              <div class="carousel-inner">
+                <!-- Depoimento 1 -->
+                <div class="carousel-item active" data-bs-interval="5000">
+                  <i
+                    class="bi bi-quote"
+                    style="font-size: 3rem; color: var(--cor-primaria)"
+                  ></i>
+                  <p class="testimonial-text">
+                    "Melhor barbearia da cidade! Atendimento excepcional e o
+                    corte sempre sai exatamente como eu peço. A cerveja de
+                    cortesia é um toque genial."
+                  </p>
+                  <h5 class="text-white mt-3">- Rafael Costa</h5>
+                </div>
+
+                <!-- Depoimento 2 -->
+                <div class="carousel-item" data-bs-interval="5000">
+                  <i
+                    class="bi bi-quote"
+                    style="font-size: 3rem; color: var(--cor-primaria)"
+                  ></i>
+                  <p class="testimonial-text">
+                    "A barboterapia com toalha quente me fez relaxar depois de
+                    um longo dia de trabalho. Produtos de alta qualidade e
+                    ambiente super agradável."
+                  </p>
+                  <h5 class="text-white mt-3">- Marcos Silva</h5>
+                </div>
+
+                <!-- Depoimento 3 -->
+                <div class="carousel-item" data-bs-interval="5000">
+                  <i
+                    class="bi bi-quote"
+                    style="font-size: 3rem; color: var(--cor-primaria)"
+                  ></i>
+                  <p class="testimonial-text">
+                    "Virei cliente fiel. O aplicativo para agendamento e o
+                    atendimento rápido me ganharam. Além de ótimos
+                    profissionais, viraram amigos."
+                  </p>
+                  <h5 class="text-white mt-3">- Lucas Almeida</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO CONTATO -->
+    <section id="contato" class="py-5 mt-5 mb-5">
+      <div class="container">
+        <h2 class="section-title">Agende seu Horário</h2>
+
+        <div class="row justify-content-center mt-5 g-5">
+          <!-- Informações de Contato -->
+          <div class="col-md-4">
+            <h4 class="text-white mb-4">Informações</h4>
+            <div class="d-flex align-items-center mb-3">
+              <i
+                class="bi bi-geo-alt fs-4 me-3"
+                style="color: var(--cor-primaria)"
+              ></i>
+              <div>
+                <strong>Endereço:</strong><br />
+                Rua Fictícia, 123 - Centro, SP
+              </div>
+            </div>
+            <div class="d-flex align-items-center mb-3">
+              <i
+                class="bi bi-telephone fs-4 me-3"
+                style="color: var(--cor-primaria)"
+              ></i>
+              <div>
+                <strong>Telefone / WhatsApp:</strong><br />
+                (11) 98765-4321
+              </div>
+            </div>
+            <div class="d-flex align-items-center mb-4">
+              <i
+                class="bi bi-clock fs-4 me-3"
+                style="color: var(--cor-primaria)"
+              ></i>
+              <div>
+                <strong>Horário de Funcionamento:</strong><br />
+                Seg - Sáb: 09:00 às 20:00
+              </div>
+            </div>
+
+            <h5 class="text-white mt-4 mb-3">Siga-nos</h5>
+            <a href="#" class="text-white me-3 fs-4 hover-primary"
+              ><i class="bi bi-instagram"></i
+            ></a>
+            <a href="#" class="text-white me-3 fs-4 hover-primary"
+              ><i class="bi bi-facebook"></i
+            ></a>
+            <a href="#" class="text-white fs-4 hover-primary"
+              ><i class="bi bi-whatsapp"></i
+            ></a>
+          </div>
+
+          <!-- Formulário -->
+          <div class="col-md-6">
+            <div class="bg-dark p-4 rounded border border-secondary">
+              <form
+                onsubmit="
+                  event.preventDefault();
+                  alert(
+                    'Mensagem enviada com sucesso! Entraremos em contato em breve.',
+                  );
+                "
+              >
+                <div class="mb-3">
+                  <label for="nome" class="form-label">Nome Completo</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="nome"
+                    placeholder="Seu nome"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label">E-mail</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    placeholder="seuemail@exemplo.com"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="servico" class="form-label"
+                    >Serviço Desejado</label
+                  >
+                  <select class="form-select form-control" id="servico">
+                    <option selected>Selecione um serviço</option>
+                    <option value="1">Corte</option>
+                    <option value="2">Barba</option>
+                    <option value="3">Corte + Barba</option>
+                    <option value="4">Dúvida Geral</option>
+                  </select>
+                </div>
+                <div class="mb-4">
+                  <label for="mensagem" class="form-label"
+                    >Mensagem (opcional)</label
+                  >
+                  <textarea
+                    class="form-control"
+                    id="mensagem"
+                    rows="3"
+                    placeholder="Gostaria de agendar para o dia..."
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-custom w-100">
+                  Enviar Mensagem
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+      <div class="container text-center">
+        <p class="mb-0 text-muted">
+          &copy; 2026 Barbearia Estilo Livre. Todos os direitos reservados.
+          <br />
+          <small>Projeto fictício desenvolvido para fins de estudo.</small>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS com Popper.js (necessário para o funcionamento do menu mobile e carousel) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script simples para fechar o menu mobile ao clicar em um link -->
+    <script>
+      const navLinks = document.querySelectorAll(".nav-link");
+      const menuToggle = document.getElementById("navbarNav");
+      const bsCollapse = new bootstrap.Collapse(menuToggle, { toggle: false });
+      navLinks.forEach((l) => {
+        l.addEventListener("click", () => {
+          if (menuToggle.classList.contains("show")) {
+            bsCollapse.toggle();
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
